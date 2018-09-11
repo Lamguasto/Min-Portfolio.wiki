@@ -4,10 +4,10 @@
 
 ## Inledning:
  
-### Syfte:
+## Syfte:
 Syftet med  laborationen är att räkna ut sambandet mellan vattnets lyftkraft och den undanträngda vätskans volym.  
 
-### Teori:
+## Teori:
 På grund av att vi vill få fram sambandet mellan den undanträngda vätskans volym och vattnets lyftkraft , så måste vi starta med att kolla på hur krafterna ser ut, och i denna laboration så har vi en jämviktssituation, vilket innebär att vi använder Newtons första lag, vilket lyder “En kropp förblir i vila eller likformig rörelse så länge vektorsumman av alla krafter som verkar på kroppen är lika med noll”. I laborationen krävs det alltså att man fäster metallstaven i ställningen så det blir helt stilla, vilket leder till att vektorsumman av alla krafter är lika med noll.
 
 ### Formler:
