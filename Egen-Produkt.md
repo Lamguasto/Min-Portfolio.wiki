@@ -1,7 +1,7 @@
 # Egen Produkt  					Av: August Te16B
 ### Skal till klockor gjort av Polypropen och Microfiber 
 ### Produktegenskaper
-*Klockan blir vattentät 
+* Klockan blir vattentät 
 * Polypropen skjuter bort vattnet från klockan och gör klockan 
   vattentät
 * Bra elasticitet på armbandet på klockan
